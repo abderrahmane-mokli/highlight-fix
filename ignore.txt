@@ -1,0 +1,1 @@
+# One word or identifier per line, case insensitive.
