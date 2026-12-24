@@ -1,7 +1,0 @@
-{
-  "hotkey": "<alt>+q",
-  "mode": "fast",
-  "restore_clipboard": true,
-  "ignore_path": "ignore.txt",
-  "model": "llama3.2"
-}
